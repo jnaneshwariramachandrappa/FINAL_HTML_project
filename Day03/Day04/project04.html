@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+    <style>
+        /* Optional basic styling to cleanly align table cells like a native form */
+        table {
+            border-collapse: separate;
+            border-spacing: 10px 15px; /* Adds uniform spacing between rows */
+        }
+        td:first-child {
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        button[type="submit"] {
+    background-color: green; 
+    color: white;}
+    </style>
+</head>
+<body>
+
+     <h1>Course Registration Form</h1>
+     <form action="">
+        <table>
+
+            <tr>
+                <td><label for="firstName">First Name</label></td>
+                <td><input type="text" id="firstName" placeholder="Ex: Jnaneshwari" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="lastname">Last Name</label></td>
+                <td><input type="text" id="surname" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="mobile">Mobile Number</label></td>
+                <td><input type="tel" id="mobile" pattern="[0-9]{10}" maxlength="10" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" placeholder="example@gmail.com" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" required/></td>
+            </tr>
+
+            <!-- Confirm Password -->
+            <tr>
+                <td><label for="confirmPassword">Confirm Password</label></td>
+                <td><input type="password" id="confirmPassword" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="dob">Date of Birth</label></td>
+                <td><input type="date" id="dob" required/></td>
+            </tr>
+
+            <tr>
+                <td><label for="age">Age</label></td>
+                <td><input type="number" id="age" required/></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="MALE"/>
+                    <label for="male">MALE</label>
+                    
+                    <input type="radio" id="female" name="gender" value="FEMALE"/>
+                    <label for="female">FEMALE</label>
+                    
+                    <input type="radio" id="others" name="gender" value="OTHERS"/>
+                    <label for="others">OTHERS</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Select Course</td>
+                <td>
+                    <input type="checkbox" id="courseJava" name="courses" value="Java Full Stack"/>
+                    <label for="courseJava">Java Full Stack</label>
+
+                    <input type="checkbox" id="coursePython" name="courses" value="Python Full Stack"/>
+                    <label for="coursePython">Python Full Stack</label>
+
+                    <input type="checkbox" id="courseData" name="courses" value="Data Science"/>
+                    <label for="courseData">Data Science & AI</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="country">Select Country</label></td>
+                <td>
+                    <select name="country" id="country" required>
+                        <option value="" disabled selected>Select Country</option>
+                        <option value="INDIA">INDIA</option>
+                        <option value="USA">USA</option>
+                        <option value="CHINA">CHINA</option>
+                        <option value="GERMANY">GERMANY</option>
+                    </select>
+                </td>
+            </tr>
+
+           
+            <tr>
+                <td><label for="profilePic">Upload Picture</label></td>
+                <td><input type="file" id="profilePic" required/></td>
+            </tr>
+
+           
+            <tr>
+                <td></td>
+                <td><button type="submit">APPLY</button></td>
+            </tr>
+        </table>
+     </form>
+
+</body>
+</html>
